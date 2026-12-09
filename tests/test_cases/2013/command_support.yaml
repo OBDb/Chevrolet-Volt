@@ -182,7 +182,7 @@ unsupported_commands_by_ecu:
   - 7E0.7E8.22C901
   - 7E0.7E8.22C902
   "7E4":
-  - 7E4.7EC.224531:VOLT_CHARGE_LVL
+  - 7E4.7EC.224531
   "DA11":
   - DA11.220010
   - DA11.22002F

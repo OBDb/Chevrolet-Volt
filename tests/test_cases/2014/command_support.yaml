@@ -194,7 +194,7 @@ unsupported_commands_by_ecu:
   - 7E3.7EB.0142
   "7E4":
   - 7E4.7EC.0142
-  - 7E4.7EC.224531:VOLT_CHARGE_LVL
+  - 7E4.7EC.224531
   "7E5":
   - 7E5.7ED.0142
   "7E7":
